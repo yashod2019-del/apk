@@ -1,0 +1,10 @@
+kivy
+yt-dlp
+pydub
+ffmpeg-python
+sounddevice
+scipy
+requests
+deep-translator
+edge-tts
+moviepy
